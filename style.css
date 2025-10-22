@@ -1,0 +1,66 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Warna & background berbeda setiap bagian */
+header {
+  background-color: #70a1ff;
+  text-align: center;
+  padding: 20px;
+  color: white;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #1e90ff;
+  padding: 10px 30px;
+}
+
+.logo {
+  font-size: 1.5em;
+  font-weight: bold;
+  color: white;
+}
+
+.menu a {
+  color: white;
+  text-decoration: none;
+  margin: 0 10px;
+}
+
+.menu a:hover {
+  text-decoration: underline;
+}
+
+section {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 20px;
+  background-color: #f1f2f6;
+  padding: 20px;
+}
+
+article {
+  background-color: #dfe4ea;
+  padding: 15px;
+  border-radius: 8px;
+}
+
+aside {
+  background-color: #ced6e0;
+  padding: 15px;
+  border-radius: 8px;
+}
+
+footer {
+  background-color: #2f3542;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 10px;
+}
